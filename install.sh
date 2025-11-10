@@ -29,7 +29,7 @@ if [ -d "nv-dcgm-exporter" ]; then
 fi
 
 echo "Downloading nv-dcgm-exporter..."
-git clone https://github.com/YOUR_USERNAME/nv-dcgm-exporter.git
+git clone https://github.com/3samhuang/nv-dcgm-exporter.git
 
 # 進入目錄並啟動
 cd nv-dcgm-exporter
